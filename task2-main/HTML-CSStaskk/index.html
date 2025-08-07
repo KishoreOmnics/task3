@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce</title>
+    <link href="styles.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="head-items">
+      <!--For logo-->
+      <div class="logo">
+        <a href="index.html">
+          <img src="./Images/logo.png" alt="Logo" />
+        </a>
+      </div>
+
+      <!--for nav links on header-->
+
+      <div>
+        <ul class="nav-items">
+          <a href="./index.html"><li>Home</li></a>
+          <a href="#footer-id"><li>Contact</li></a>
+          <a href="#about-us"><li>About Us</li></a>
+
+          <li>
+            <select
+              name="cars"
+              id="cars"
+              class="head-select"
+              onchange="location.href=this.value"
+            >
+              <option value="#Trending-section">Categories</option>
+              <option value="#Electronics">Electronics</option>
+              <option value="#Clothing">Clothing</option>
+              <option value="#Books">Books</option>
+              <option value="#Beauty">Beauty</option>
+              <option value="#Sports">Sports</option>
+            </select>
+          </li>
+
+          <li>
+            <a href="login.html" class="login-button" id="authbtn">Login</a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="banner">
+      <img src="./Images/f23d56e0b5d37cff (1).webp" />
+    </div>
+
+    <div class="item-Buttons">
+      <button name="Add" class="Add-item-button" value="Add-item">
+        Add-Items
+      </button>
+      <button name="Add" class="cart-items-button" value="View-items">
+        View-Cart
+      </button>
+    </div>
+    <!--  Background -->
+    <div class="overlay hidden"></div>
+
+    <!--  Form -->
+    <div id="productsdiv" class="form hidden">
+      <span class="close" title="Close Form">x</span>
+      <form id="productForm">
+        <h2>Add New Product</h2>
+        <label for="productName"><h3>Product Name</h3></label>
+        <input
+          type="text"
+          id="productName"
+          placeholder="Ex:IPhone 16 Pro Max"
+        />
+        <p
+          class="error-message"
+          id="error-productName"
+          style="color: red; margin-top: -8px"
+        ></p>
+
+        <label for="productCategory"><h3>Category</h3></label>
+        <select id="productCategory">
+          <option value="">Select Category</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Clothing">Clothing</option>
+          <option value="Books">Books</option>
+
+          <option value="Beauty">Beauty</option>
+          <option value="Sports">Sports</option>
+        </select>
+        <label for="productDescription"><h3>Description</h3></label>
+        <textarea
+          id="productDescription"
+          rows="3"
+          placeholder="Features..Speaiality"
+        ></textarea>
+        <p
+          class="error-message"
+          id="error-productDescription"
+          style="color: red; margin-top: -8px"
+        ></p>
+
+        <label for="productPrice"><h3>Price</h3></label>
+        <input type="number" id="productPrice" placeholder="In Rupees" />
+        <p
+          class="error-message"
+          id="error-productPrice"
+          style="color: red; margin-top: -8px"
+        ></p>
+
+        <label for="productImage"><h3>Image URL</h3></label>
+        <input type="text" id="productImage" />
+        <p
+          class="error-message"
+          id="error-productImage"
+          style="color: red; margin-top: -8px"
+        ></p>
+        <input type="hidden" id="id" />
+
+        <div class="form-buttons">
+          <button type="submit" id="save">Submit</button>
+        </div>
+      </form>
+    </div>
+    <main class="container">
+      <div class="new-caption">
+        <div class="name-heading">
+          <h2>Sample Products</h2>
+        </div>
+        <div class="new-icons">
+          <div class="newflexicon">
+            <img src="./Images/newgrid.png" title="Grid-View" />
+          </div>
+          <div class="newgridicon">
+            <img src="./Images/newflex.png" title="Flex-View" />
+          </div>
+        </div>
+      </div>
+      <div class="line"></div>
+
+      <div class="cards-container">
+        <div class="card-f">
+          <div class="img1">
+            <img src="./Images/desk.jpg" alt="Chair" />
+          </div>
+          <div class="info1">
+            <ul>
+              <li>Comfort and Pefect</li>
+              <li>Pay and Use</li>
+              <li>Cheap and Best</li>
+              <a href="#Electronics"
+                ><button class="know-flex" onchange="location.href=this.value">
+                  Know More
+                </button></a
+              >
+            </ul>
+          </div>
+        </div>
+
+        <div class="card-f">
+          <div class="img2">
+            <img src="./Images/chair.png" alt="Desk" />
+          </div>
+          <div class="info2">
+            <ul>
+              <li>Comfort and Pefect</li>
+              <li>Pay and Use</li>
+              <li>Cheap and Best</li>
+              <a href="#Electronics">
+                <button class="know-flex" onchange="location.href=this.value">
+                  Know More
+                </button></a
+              >
+            </ul>
+          </div>
+        </div>
+
+        <div class="card-f">
+          <div class="img3">
+            <img src="./Images/bed-use" alt="bed" />
+          </div>
+          <div class="info3">
+            <ul>
+              <li>Comfort and Pefect</li>
+              <li>Pay and Use</li>
+              <li>Cheap and Best</li>
+              <a href="#Electronics">
+                <button class="know-flex" onchange="location.href=this.value">
+                  Know More
+                </button>
+              </a>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card-f">
+          <div class="img4">
+            <img src="./Images/hanging.png" alt="blub" />
+          </div>
+          <div class="info4">
+            <ul>
+              <li>Comfort and Pefect</li>
+              <li>Pay and Use</li>
+              <li>Cheap and Best</li>
+              <a href="#Electronics">
+                <button class="know-flex" onchange="location.href=this.value">
+                  Know More
+                </button></a
+              >
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section class="item-info">
+      <h3 id="Electronics">Electronics</h3>
+      <div id="ElectronicsSection" class="category-section"></div>
+      <h3 id="Clothing">Clothing</h3>
+      <div id="ClothingSection" class="category-section"></div>
+      <h3 id="Books">Books</h3>
+      <div id="BooksSection" class="category-section"></div>
+      <h3 id="Beauty">Beauty</h3>
+      <div id="BeautySection" class="category-section"></div>
+      <h3 id="Sports">Sports</h3>
+      <div id="SportsSection" class="category-section"></div>
+      <!--About Us-->
+      <div class="about-us" id="about-us">
+        <div class="abtus">
+          <img src="./Images/about-us.png" class="about-info" />
+          <!-- <h3>Know About Us</h3> -->
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga odio
+            aperiam, provident suscipit fugit corporis culpa dolor minima, sint
+            nam eaque, facere commodi ipsa. Atque dolorem neque accusantium
+            similique odio aliquid repellat eaque quos, impedit ipsam
+            dignissimos? Voluptatum nostrum, fugit ipsum optio iusto expedita,
+            dolorum suscipit ex repellendus magni nobis alias ut illum, ad quod
+            eius mollitia ullam? Asperiores illum reprehenderit quod sed omnis
+            dolores voluptatem incidunt minima in a nam deleniti aliquid
+            cupiditate recusandae cumque voluptatibus ratione nobis, distinctio
+            molestias sint aperiam culpa veritatis dignissimos blanditiis!
+            Voluptate quis rerum quo obcaecati dicta, porro alias eaque sed
+            iusto? Facilis, possimus?.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--Footer Section with form-->
+    <footer class="footer-form" id="footer-id">
+      <div class="form-items">
+        <h2 class="footer-heading">Your Opinion Matters:</h2>
+
+        <form action="./submitted.html" method="get">
+          <label for="Fname"></label>
+          <input
+            id="Fname"
+            type="text"
+            placeholder="Enter First Name"
+            required
+          /><br /><br />
+          <label for="Lname"></label>
+          <input
+            id="Lname"
+            type="text"
+            placeholder="Enter Last Name"
+          /><br /><br />
+          <label for="Fback"></label>
+          <input
+            id="Fback"
+            type="text"
+            placeholder="Give Feddback"
+            required
+          /><br />
+          <button value="submit" class="btn">Submit</button>
+        </form>
+      </div>
+
+      <div class="contact">
+        <h2>Contact Us for more info at:</h2>
+        <h3>omnics@gmail.in</h3>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt,
+          nemo.
+        </p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="login.js"></script>
+  </body>
+</html>

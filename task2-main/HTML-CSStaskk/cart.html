@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Cart</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="cart.js"></script>
+  </head>
+  <body>
+    <header class="head-items">
+      <!--For logo-->
+      <div class="logo">
+        <a href="index.html">
+          <img src="./Images/logo.png" alt="Logo" />
+        </a>
+      </div>
+
+      <!--for nav links on header-->
+
+      <div>
+        <ul class="nav-items">
+          <a href="./index.html"><li>Home</li></a>
+          <a href="#footer-id"><li>Contact</li></a>
+          <a href="#about-us"><li>About Us</li></a>
+
+          <li>
+            <select
+              name="cars"
+              id="cars"
+              class="head-select"
+              onchange="location.href=this.value"
+            >
+              <option value="#Trending-section">Categories</option>
+              <option value="#Electronics">Electronics</option>
+              <option value="#Clothing">Clothing</option>
+              <option value="#Books">Books</option>
+              <option value="#Beauty">Beauty</option>
+              <option value="#Sports">Sports</option>
+            </select>
+          </li>
+
+          <li>
+            <a href="login.html" class="login-button" id="authbtn">Login</a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <h2 class="cart-heading">Your Cart</h2>
+      <div id="cartContainer" class="cart-container"></div>
+      <div id="cartSummary" class="cart-summary"></div>
+    </main>
+  </body>
+</html>

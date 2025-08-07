@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Product Details</title>
+  <style>
+   body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+}
+
+.product-container {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+}
+
+.back-btn {
+  align-self: flex-start;
+  margin-bottom: 20px;
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.product-card {
+  display: flex;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 80%;
+  max-width: 1000px;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.product-image img {
+  width: 300px;
+  height: auto;
+  border-radius: 8px;
+  min-width: 300px;
+}
+
+.product-details {
+  margin-left: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-details h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.product-details p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.price {
+  font-size: 20px;
+  color: green;
+  margin-top: 10px;
+  font-weight: bold ;
+}
+.Price-head{
+  color:black;
+}
+
+.buy-btn {
+ background-color: rgb(5, 239, 122);
+  color: rgb(15, 15, 15);
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  margin-top: 15px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: 440px;
+}
+  </style>
+</head>
+<body>
+
+  <div class="product-detail-container">
+    <div class="product-image">
+    </div>
+   <div class="product-container" id="product-container">
+  </div>
+
+
+  
+  <script src="./details.js"></script>
+
+</body>
+</html>

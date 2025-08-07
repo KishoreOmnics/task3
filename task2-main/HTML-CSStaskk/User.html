@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="head-items">
+        <!--For logo-->
+        <div class="logo">
+         <a href="index.html">
+            <img src="./Images/logo.png" alt="Logo">
+         </a>
+        </div>
+
+        <!--for nav links on header-->
+        
+        <div>
+            <ul class="nav-items">
+                <a href="./index.html"><li>Home</li></a>
+                <a href="#footer-id"><li>Contact</li></a>
+                <a href="#about-us"><li>About Us </li></a>
+               
+                <li>
+
+                     <select name="cars" id="cars" class="head-select" onchange="location.href=this.value">
+                       
+    <option  value="#Trending-section">Categories</option>
+                  <option value="#Elec">Electronics</option>
+                     <option value="#Cloth">Clothing</option>
+                     <option value="#books">Books</option>
+                     <option value="#beauty">Beauty</option>
+                      <option value="#sports">Sports</option>
+                    </select>
+            </li>
+           
+          <li><a href="login.html" class="login-button" id="authbtn">Login</a></li>
+            </ul>
+
+        </div>
+    </header>
+
+      <div class="banner">
+        <img src="./Images/banner-2.jpg">
+    </div>
+    <div class="cat-header">
+            <h2> Trending Categories</h2>
+            <div class="item-Buttons">
+                <!-- <button name="Add" class="Add-item-button" value="Add-item">Add-Items</button> -->
+                 <button name="Add" class="cart-items-button" value="View-items">View-Cart </button>
+            </div> 
+      </div> 
+
+        <section class="categories">
+
+            <div class="items-circle">
+                <a href="#Trending-section">
+                    <img src="./Images/smart-watch.png" title="watches">
+                </a>
+                <h3>Watches</h3>
+            </div>
+
+            <div class="items-circle">
+                <a href="#Trending-section"><img src="./Images/electronic.png" title="Electronic"></a>
+                 <h3>Gadgets</h3>
+            </div>
+
+            <div class="items-circle">
+                <a href="#Trending-section"><img src="./Images/fashion.png" title="Fashion"></a>
+                 <h3>Fashion</h3>
+           </div>
+
+            <div class="items-circle">
+                 <a href="#Trending-section"><img src="./Images/gaming.png" title="Gaming"></a>
+                  <h3>Fun</h3>
+            </div>
+
+
+        </section>
+
+<!--  Background -->
+<div  class="overlay hidden"></div>
+
+<!--  Form -->
+<div id="productsdiv" class="form hidden">
+      <span class="close" title="Close Form">x</span>
+  <form id="productForm">
+    <h2>Add New Product</h2>
+
+
+    <label for="productName">Product Name:</label>
+    <input type="text" id="productName" placeholder="Ex:IPhone 16 Pro Max" />
+
+    <label for="productDescription">Description:</label>
+    <textarea id="productDescription" rows="3" placeholder="Features..Speaiality"  required></textarea>
+
+    <label for="productPrice">Price:</label>
+    <input type="number" id="productPrice" placeholder="In Rupees" required />
+
+    <label for="productImage">Image URL:</label>
+    <input type="text" id="productImage" required />
+
+    <label for="productCategory">Category:</label>
+    <select id="productCategory" required>
+      <option value="">Select Category</option>
+      <option value="Electronics">Electronics</option>
+      <option value="Clothing">Clothing</option>
+      <option value="Books">Books</option>
+      <option value="Furniture">Furniture</option>
+      <option value="Beauty">Beauty</option>
+      <option value="Sports">Sports</option>
+    </select>
+
+    <div class="form-buttons">
+      <button type="submit">Submit</button>
+      
+    </div>
+  </form>
+</div>
+
+
+    <main class="container">
+
+        <div class="Caption">
+            
+            <div class="name-heading">
+              <h2>Our Sample Products:
+            </h2>
+            </div>
+
+            <div class="Icons">
+                 <div class="flex-icon flex-view-btn"> 
+                    <div>
+                    <a href="index.html">
+                    <img src="./Images/flex-img.png" title="View In Flex-List">
+                  
+                  </div>
+                  <div >
+                    <p >Flex-View</p>
+                  </div>
+                  </a>
+                  </div>
+
+                <div class="grid-icon grid-view-btn">
+                    <div>
+                   
+                    <img src="./Images/grid-img.png"  title="View in Grid-Layout"></div>
+                    <div><p>Grid-View</p></div>
+                  
+                    </div>
+            </div>
+           
+        </div>
+        <div class="line">
+            
+           </div>
+
+        <div class="cards-container">
+            
+            <div class="card-f">
+                <div class="img1">
+                    <img src="./Images/desk.jpg" alt="Chair">
+                </div>
+                <div class="info1">
+                    <ul>
+                        <li>Comfort and Pefect</li>
+                        <li>Pay and Use</li>
+                        <li>Cheap and Best</li>
+                        <a href="#desks"><Button class="know-flex">Know More</Button></a>
+                    </ul>
+                </div>
+            </div>
+
+             <div class="card-f">
+                <div class="img2">
+                    <img src="./Images/chair.png" alt="Desk">
+                </div>
+                <div class="info2"> <ul>
+                        <li>Comfort and Pefect</li>
+                        <li>Pay and Use</li>
+                        <li>Cheap and Best</li><a href="#chairs">
+                        <Button class="know-flex">Know More</Button></a>
+                    </ul>
+                </div>
+            </div>
+
+             <div class="card-f">
+                <div class="img3">
+                    <img src="./Images/bed.png" alt="bed">
+                </div>
+                <div class="info3">
+                     <ul>
+                        <li>Comfort and Pefect</li>
+                        <li>Pay and Use</li>
+                        <li>Cheap and Best</li>
+                        <a href="#beds">
+                            <Button class="know-flex">Know More</Button>
+                        </a>
+                    </ul>
+                </div>
+            </div>
+
+             <div class="card-f">
+                <div class="img4">
+                    <img src="./Images/hanging.png" alt="blub">
+                </div>
+                <div class="info4">
+                     <ul>
+                        <li>Comfort and Pefect</li>
+                        <li>Pay and Use</li>
+                        <li>Cheap and Best</li><a href="#lamps">
+                        <Button class="know-flex">Know More</Button></a>
+                    </ul>
+                </div>
+            </div>
+
+             <div class="card-f">
+                <div class="img5">
+                    <img src="./Images/Ac.jpg" alt="lamp">
+                </div>
+                <div class="info5"> <ul>
+                        <li>Comfort and Pefect</li>
+                        <li>Pay and Use</li>
+                        <li>Cheap and Best</li><a href="#ACs">
+                        <Button class="know-flex">Know More</Button></a>
+                    </ul></div>
+            </div>
+           
+        </div>
+        
+    </main>
+  
+
+ <section class="item-info">
+<h3>Electronics</h3>
+<div id="ElectronicsSection" class="category-section">
+  
+
+    <option value="#Electronics">Electronics</option>
+                     <option value="#Clothing">Clothing</option>
+                     <option value="#Books">Books</option>
+                     <option value="#Beauty">Beauty</option>
+                      <option value="#Sports">Sports</option>
+</div>
+<h3>Clothing</h3>
+<div id="ClothingSection" class="category-section">
+  
+</div>
+<h3>Books</h3>
+<div id="BooksSection" class="category-section">
+  
+</div>
+ 
+<h3>Beauty</h3>
+<div id="BeautySection" class="category-section">
+  
+</div>
+ <h3>Sports</h3>
+<div id="SportsSection" class="category-section">
+ 
+</div>
+        <!--About Us-->
+        <div class="about-us" id="about-us">
+             <div class="abtus">
+                
+               <img src="./Images/about-us.png" class="about-info"/>
+               <!-- <h3>Know About Us</h3> -->
+               <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga odio aperiam, provident suscipit fugit corporis culpa dolor minima, sint nam eaque, facere commodi ipsa. Atque dolorem neque accusantium similique odio aliquid repellat eaque quos, impedit ipsam dignissimos? Voluptatum nostrum, fugit ipsum optio iusto expedita, dolorum suscipit ex repellendus magni nobis alias ut illum, ad quod eius mollitia ullam? Asperiores illum reprehenderit quod sed omnis dolores voluptatem incidunt minima in a nam deleniti aliquid cupiditate recusandae cumque voluptatibus ratione nobis, distinctio molestias sint aperiam culpa veritatis dignissimos blanditiis! Voluptate quis rerum quo obcaecati dicta, porro alias eaque sed iusto? Facilis, possimus?.</p>
+           </div>
+        </div>
+       
+    </section>
+    
+
+    <!--Footer Section with form-->
+    <footer class="footer-form" id="footer-id">
+
+    <div class="form-items">
+        <h2>Your Opinion Matters:</h2>
+
+    <form action="./submitted.html" method="get" >
+        <label for="Fname"></label>
+                <input id="Fname" type="text"  placeholder="Enter First Name"><br><br>
+         <label for="Lname"></label>
+                <input id="Lname" type="text"  placeholder="Enter Last Name"><br><br>
+                 <label for="Fback"></label>
+                <input id="Fback" type="text"  placeholder="Give Feddback"><br>
+                 <!-- <label for="Fback" rows="8" cols="20"></label>
+                 <textarea id="Fback" name="Enter Here"></textarea>
+                 <br> -->
+                <button value="submit" class="btn">Submit</button>
+        </form>
+    </div>
+
+    <div class="contact">
+         <h2>Contact Us for more info at:</h2>
+        <h3>omnics@gmail.in</h3>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt, nemo.</p>
+     </div>
+</footer>
+<script src="script.js"></script>
+<script src="login.js"></script>
+    
+</body>
+</html>
